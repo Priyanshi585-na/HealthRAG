@@ -1,3 +1,5 @@
 /venv
 /chroma
 /knowledge_base
+.env
+/__pycache__

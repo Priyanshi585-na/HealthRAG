@@ -1,0 +1,53 @@
+
+[
+  {
+    "question": "What is leukemia?",
+    "expected_answer": "Leukemia is a cancer of blood-forming tissues, such as bone marrow.",
+    "expected_article": "childhoodleukemia"
+  },
+  {
+    "question": "What causes an aortic aneurysm?",
+    "expected_answer": "It develops when the aortic wall weakens over time.",
+    "expected_article": "aorticaneurysm"
+  },
+  {
+    "question": "What is angioplasty?",
+    "expected_answer": "A procedure used to open narrowed or blocked blood vessels.",
+    "expected_article": "angioplasty"
+  },
+  {
+    "question": "What is coronary artery disease?",
+    "expected_answer": "A condition involving narrowing or blockage of the coronary arteries.",
+    "expected_article": "coronaryarterydisease"
+  },
+  {
+    "question": "What is an arrhythmia?",
+    "expected_answer": "An abnormal heart rhythm.",
+    "expected_article": "arrhythmia"
+  },
+  {
+    "question": "What is eosinophilic esophagitis?",
+    "expected_answer": "A chronic immune system disease affecting the esophagus.",
+    "expected_article": "eosinophilicesophagitis"
+  },
+  {
+    "question": "What is diabetic heart disease?",
+    "expected_answer": "Heart disease associated with diabetes.",
+    "expected_article": "diabeticheartdisease"
+  },
+  {
+    "question": "What are the symptoms of leukemia?",
+    "expected_answer": "Symptoms can include fatigue, fever, night sweats, bruising and unexplained weight loss.",
+    "expected_article": "childhoodleukemia"
+  },
+  {
+    "question": "Can an aortic aneurysm be prevented?",
+    "expected_answer": "Risk can be reduced through measures such as not smoking and managing blood pressure.",
+    "expected_article": "aorticaneurysm"
+  },
+  {
+    "question": "What increases the risk of an aortic aneurysm?",
+    "expected_answer": "Risk factors can include smoking, high blood pressure and other medical or genetic factors.",
+    "expected_article": "aorticaneurysm"
+  }
+]
